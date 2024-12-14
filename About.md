@@ -1,0 +1,1 @@
+BookExplorer is designed to help users effortlessly search for books and curate personalized reading lists
